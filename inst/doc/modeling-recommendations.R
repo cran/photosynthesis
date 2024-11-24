@@ -1,4 +1,4 @@
-## ---- include = FALSE---------------------------------------------------------
+## ----include = FALSE----------------------------------------------------------
 knitr::opts_chunk$set(
   collapse = TRUE,
   comment = "#>"
@@ -7,7 +7,7 @@ knitr::opts_chunk$set(
 ## ----setup--------------------------------------------------------------------
 library(photosynthesis)
 
-## ---- simple leaf, message = FALSE, eval=TRUE---------------------------------
+## ----simple leaf, message = FALSE, eval=TRUE----------------------------------
 library(photosynthesis)
 bake_par   = make_bakepar()                       # temperature response parameters
 constants  = make_constants(use_tealeaves = FALSE) # physical constants
@@ -28,7 +28,7 @@ photo(leaf_par, enviro_par, bake_par, constants, use_tealeaves = FALSE) |>
   dplyr::select(g_sc, A) |>
   knitr::kable(caption = "Stomatal conductance to CO2 (g_sc) and net photosynthetic carbon assimilation (A) from C3 photosynthesis model.")
 
-## ---- amphi leaf, message = FALSE, eval=TRUE----------------------------------
+## ----amphi leaf, message = FALSE, eval=TRUE-----------------------------------
 library(photosynthesis)
 bake_par   = make_bakepar()                       # temperature response parameters
 constants  = make_constants(use_tealeaves = FALSE) # physical constants

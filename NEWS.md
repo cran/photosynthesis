@@ -1,3 +1,7 @@
+# photosynthesis 2.1.5
+
+* Added `photoinhibition()` to light response models. This allows users to estimate photoinhibition at high light.
+
 # photosynthesis 2.1.4
 
 * Removed imports of unexported **tealeaves** functions using `:::` operator

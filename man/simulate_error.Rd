@@ -95,7 +95,7 @@ specified in \code{chamber_pars}
 This function was designed with the LI-COR LI6800 instrument in mind, but in
 principle applies to any open path gas exchange system.
 
-[COQyjnqgugpiWjwbNIBuz5yhp7XSctzgs1-5-]: R:COQyjnqgugpiWjwbNIBuz5yhp7XSctzgs1-5-\%5C
+[COeVJRVEZDCD9abtGBofcIo0mcCo2tpuCB-5-]: R:COeVJRVEZDCD9abtGBofcIo0mcCo2tpuCB-5-\%5C
 }
 \examples{
 library(photosynthesis)
